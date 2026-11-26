@@ -58,7 +58,7 @@ const Lockpad = ({ onUnlock }) => {
         borderRadius: '20px',
         backdropFilter: 'blur(10px)'
       }}>
-        {['1', '2', '3', '4', '5', '6', '7', '8', '9', '0', '⌫']}
+        {['1', '2', '3', '4', '5', '6', '7', '8', '9', '0', '⌫']
         .map((btn, idx) => (
           <button
             key={idx}
