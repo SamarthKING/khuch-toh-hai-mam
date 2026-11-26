@@ -1,0 +1,14 @@
+# Dependencies
+node_modules/
+
+# Build output (add to separate branch for GitHub Pages)
+dist/
+
+# IDE
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
